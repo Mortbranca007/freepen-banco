@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Banco Público Free Pen</title>
+<style>
+  body{margin:0;font-family:system-ui,sans-serif;background:#f4f6fa;color:#0f172a;padding:24px}
+  .wrap{max-width:760px;margin:0 auto}
+  .card{background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:18px;margin-top:14px;box-shadow:0 2px 10px rgba(15,23,42,.05)}
+  h1{margin:0 0 6px;font-size:26px}
+  .muted{color:#526277}
+  .pack{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px;border:1px solid #e2e8f0;border-radius:12px;margin-top:10px}
+  .badge{background:#edf3ff;color:#1d5fd1;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700}
+  a.btn{display:inline-block;padding:8px 12px;background:#1d5fd1;color:#fff;text-decoration:none;border-radius:9px;font-size:13px;font-weight:600}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <h1>📚 Banco Público Free Pen</h1>
+    <p class="muted">Catálogo oficial de questões pronto para baixar direto dentro do aplicativo <strong>Free Pen</strong>.</p>
+    <p><span class="badge">Endpoint JSON: index.json</span></p>
+  </div>
+  <div class="card" id="packs">Carregando pacotes…</div>
+</div>
+<script>
+fetch("index.json").then(r=>r.json()).then(d=>{
+  const el=document.getElementById("packs");
+  el.innerHTML=`<h2 style="margin:0 0 8px">Pacotes disponíveis (${d.total_questoes||0} questões)</h2>` +
+    (d.disciplinas||[]).map(p=>`<div class="pack">
+      <div><strong>${p.nome}</strong><div class="muted" style="font-size:13px">${p.total} questões${p.apoios?` · ${p.apoios} apoios`:""}</div></div>
+      <a class="btn" href="${p.arquivo}" download>Baixar JSON</a>
+    </div>`).join("");
+}).catch(()=>{document.getElementById("packs").textContent="Abra index.json pelo aplicativo Free Pen.";});
+</script>
+</body>
+</html>

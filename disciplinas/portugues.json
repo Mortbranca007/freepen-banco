@@ -1,0 +1,78 @@
+[
+  {
+    "enunciado": "Observe a tirinha no tribunal. O humor da cena decorre principalmente do fato de que:",
+    "imagem": "../tirinhas/05_chatgpt_tribunal_inocente.jpg",
+    "alternativas": [
+      "A ré afirma ser inocente, mas sua própria conversa com a IA revela a confissão do crime.",
+      "O juiz não sabe ler mensagens digitais.",
+      "O computador exibiu uma conversa de outra pessoa por engano.",
+      "Os livros na mesa proibiam o uso de provas digitais.",
+      "A ré confessou o crime diretamente ao juiz antes do julgamento."
+    ],
+    "correta": "A",
+    "disciplina": "Português e Cidadania Digital",
+    "serie": "Ensino Médio",
+    "assunto": "Interpretação de Texto e Humor",
+    "dificuldade": "Fácil",
+    "pontos": 1,
+    "explicacao": "A contradição entre a fala 'Eu sou inocente!' e o histórico exibido na tela gera o efeito de humor.",
+    "categoria": "Com tirinha"
+  },
+  {
+    "enunciado": "Analise a tirinha sobre aceitar termos de uso na internet. Qual problema de segurança digital é criticado pela cena?",
+    "imagem": "../tirinhas/09_aceitar_termos_dados.jpg",
+    "alternativas": [
+      "O hábito de aceitar contratos e permissões invasivas de dados sem ler os termos.",
+      "A lentidão da internet ao carregar formulários longos.",
+      "A falta de café durante o trabalho remoto.",
+      "O uso de notebooks antigos em ambientes escolares.",
+      "A proibição de usar cookies em qualquer site."
+    ],
+    "correta": "A",
+    "disciplina": "Português e Cidadania Digital",
+    "serie": "Ensino Fundamental II / Médio",
+    "assunto": "Leitura Crítica e Educação Digital",
+    "dificuldade": "Fácil",
+    "pontos": 1,
+    "explicacao": "O personagem clica em aceitar sem ler que está autorizando a transferência de todos os seus dados pessoais.",
+    "categoria": "Com tirinha"
+  },
+  {
+    "enunciado": "Observe a tirinha da sala de aula. A fala do professor “As perguntas devem ser feitas durante a aula, não durante a prova” destaca a importância de:",
+    "imagem": "../tirinhas/07_perguntas_durante_aula.jpg",
+    "alternativas": [
+      "Esclarecer dúvidas no momento da aprendizagem, antes da avaliação.",
+      "Evitar qualquer pergunta durante todo o semestre.",
+      "Substituir as aulas expositivas apenas por provas.",
+      "Responder à prova sem ler o enunciado.",
+      "Fazer perguntas somente após a entrega das notas."
+    ],
+    "correta": "A",
+    "disciplina": "Português e Cidadania Digital",
+    "serie": "Ensino Fundamental II",
+    "assunto": "Interpretação de Tirinha",
+    "dificuldade": "Fácil",
+    "pontos": 1,
+    "explicacao": "Tanto o cartaz no quadro ('Dúvidas? Pergunte durante a aula!') quanto a fala do professor reforçam esse hábito.",
+    "categoria": "Com tirinha"
+  },
+  {
+    "enunciado": "Na tirinha da entrega da prova corrigida, a expressão facial e a fala do aluno (“Não professor, eu vou me comportar agora...”) indicam:",
+    "imagem": "../tirinhas/08_nota_baixa_comportar.jpg",
+    "alternativas": [
+      "Arrependimento tardio após ignorar os avisos para prestar atenção.",
+      "Alegria com o resultado obtido na avaliação.",
+      "Indiferença em relação à nota da disciplina.",
+      "Confiança de que acertou todas as cinco questões.",
+      "Surpresa positiva com o carimbo do professor."
+    ],
+    "correta": "A",
+    "disciplina": "Português e Cidadania Digital",
+    "serie": "Ensino Fundamental II",
+    "assunto": "Leitura e Inferência",
+    "dificuldade": "Fácil",
+    "pontos": 1,
+    "explicacao": "As mãos juntas em súplica e o suor no rosto mostram desespero e arrependimento tardio.",
+    "categoria": "Com tirinha"
+  }
+]

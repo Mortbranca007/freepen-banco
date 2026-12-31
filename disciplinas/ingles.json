@@ -1,0 +1,116 @@
+[
+  {
+    "enunciado": "Observe a tirinha acima. Na frase “You are more beautiful than anyone else”, qual estrutura gramatical foi utilizada?",
+    "imagem": "../tirinhas/02_grammar_comparative_past.jpg",
+    "alternativas": [
+      "Comparativo de superioridade (more + adjetivo + than)",
+      "Superlativo de inferioridade",
+      "Present Continuous",
+      "Future Simple com will",
+      "Voz passiva no passado"
+    ],
+    "correta": "A",
+    "disciplina": "Inglês",
+    "serie": "Ensino Médio",
+    "assunto": "Comparative & Past Tenses",
+    "dificuldade": "Fácil",
+    "pontos": 1,
+    "explicacao": "Adjetivos longos como 'beautiful' formam o comparativo com 'more + adjetivo + than'.",
+    "categoria": "Com tirinha"
+  },
+  {
+    "enunciado": "Com base na tirinha “I was hoping we would end up together”, o trecho destacado “was hoping” expressa uma ação no:",
+    "imagem": "../tirinhas/02_grammar_comparative_past.jpg",
+    "alternativas": [
+      "Past Continuous (passado contínuo)",
+      "Simple Present (presente simples)",
+      "Present Perfect (presente perfeito)",
+      "Imperative (imperativo)",
+      "Simple Future (futuro simples)"
+    ],
+    "correta": "A",
+    "disciplina": "Inglês",
+    "serie": "Ensino Médio",
+    "assunto": "Past Continuous",
+    "dificuldade": "Fácil",
+    "pontos": 1,
+    "explicacao": "A estrutura 'was/were + verbo com -ing' caracteriza o Past Continuous.",
+    "categoria": "Com tirinha"
+  },
+  {
+    "enunciado": "Leia a tirinha do estudante na carteira. A expressão informal “wanna” na fala “I wanna go home, but I need to finish this” equivale a:",
+    "imagem": "../tirinhas/03_wanna_go_home_3h.jpg",
+    "alternativas": [
+      "want to",
+      "going to",
+      "have to",
+      "would like",
+      "used to"
+    ],
+    "correta": "A",
+    "disciplina": "Inglês",
+    "serie": "9º Ano / Ensino Médio",
+    "assunto": "Informal Contractions",
+    "dificuldade": "Fácil",
+    "pontos": 1,
+    "explicacao": "'Wanna' é a contração oral/informal de 'want to'.",
+    "categoria": "Com tirinha"
+  },
+  {
+    "enunciado": "Observe a tirinha motivacional. Segundo o personagem, por que ele estudava tanto inglês?",
+    "imagem": "../tirinhas/01_english_dream_never_give_up.jpg",
+    "alternativas": [
+      "Porque sonhava em morar no exterior para ajudar sua família.",
+      "Porque queria ser jogador de futebol profissional.",
+      "Porque precisava passar em um teste de matemática.",
+      "Porque não gostava de estudar outras matérias.",
+      "Porque queria viajar apenas a turismo."
+    ],
+    "correta": "A",
+    "disciplina": "Inglês",
+    "serie": "Ensino Médio",
+    "assunto": "Reading Comprehension",
+    "dificuldade": "Fácil",
+    "pontos": 1,
+    "explicacao": "No 1º quadrinho, ele afirma: 'I dreamed of living abroad to help my family.'",
+    "categoria": "Com tirinha"
+  },
+  {
+    "enunciado": "Analise a tirinha sobre o jogador de futebol e o inglês. Qual visão crítica ou ironia pode ser discutida a partir da fala dos estudantes?",
+    "imagem": "../tirinhas/12_football_english_player.jpg",
+    "alternativas": [
+      "A crença equivocada de que atletas profissionais não precisam do inglês em carreiras internacionais.",
+      "A ideia de que o futebol só existe nos Estados Unidos.",
+      "A proibição do uso do inglês em campeonatos escolares.",
+      "A afirmação de que aprender inglês impede a prática esportiva.",
+      "A obrigatoriedade de falar apenas português em clubes europeus."
+    ],
+    "correta": "A",
+    "disciplina": "Inglês",
+    "serie": "Ensino Médio",
+    "assunto": "Inglês como Língua Global",
+    "dificuldade": "Mediana",
+    "pontos": 1,
+    "explicacao": "O inglês é língua franca no esporte internacional, contratos, entrevistas e transferências.",
+    "categoria": "Com tirinha"
+  },
+  {
+    "enunciado": "Leia a citação de A. P. J. Abdul Kalam na imagem: “You have to dream before your dreams can come true.” Qual é a tradução mais adequada?",
+    "imagem": "../tirinhas/13_abdul_kalam_dream.jpg",
+    "alternativas": [
+      "Você precisa sonhar antes que seus sonhos possam se tornar realidade.",
+      "Você deve dormir para esquecer os seus sonhos.",
+      "Seus sonhos nunca se realizam se você pensar demais.",
+      "É impossível sonhar depois que o dia começa.",
+      "Sonhar é menos importante do que trabalhar sem descanso."
+    ],
+    "correta": "A",
+    "disciplina": "Inglês",
+    "serie": "Ensino Fundamental II / Médio",
+    "assunto": "Interpretação e Vocabulário",
+    "dificuldade": "Fácil",
+    "pontos": 1,
+    "explicacao": "'Come true' significa tornar-se realidade / realizar-se.",
+    "categoria": "Com tirinha"
+  }
+]

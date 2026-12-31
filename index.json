@@ -1,0 +1,36 @@
+{
+  "nome": "Banco Público Free Pen",
+  "versao": 2,
+  "atualizado_em": "2026-12-30",
+  "total_questoes": 865,
+  "disciplinas": [
+    {
+      "id": "historia-moderna-plus",
+      "nome": "História · Moderna PLUS (16 Capítulos)",
+      "total": 240,
+      "apoios": 64,
+      "arquivo": "disciplinas/historia_moderna_plus_240q.json"
+    },
+    {
+      "id": "ingles-completo",
+      "nome": "Inglês · Moderna PLUS Completo + Tirinhas",
+      "total": 467,
+      "apoios": 95,
+      "arquivo": "disciplinas/ingles_completo_467q.json"
+    },
+    {
+      "id": "ingles-pratica-traducao",
+      "nome": "Inglês · Prática de Tradução (Texto + Frases)",
+      "total": 154,
+      "apoios": 44,
+      "arquivo": "disciplinas/ingles_pratica_traducao_154q.json"
+    },
+    {
+      "id": "portugues-cidadania",
+      "nome": "Português e Cidadania Digital",
+      "total": 4,
+      "apoios": 0,
+      "arquivo": "disciplinas/portugues.json"
+    }
+  ]
+}
