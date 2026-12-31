@@ -1,8 +1,8 @@
 {
   "nome": "Banco Público Free Pen",
   "versao": 2,
-  "atualizado_em": "2026-12-30",
-  "total_questoes": 865,
+  "atualizado_em": "2026-12-31",
+  "total_questoes": 861,
   "disciplinas": [
     {
       "id": "historia-moderna-plus",
@@ -24,13 +24,6 @@
       "total": 154,
       "apoios": 44,
       "arquivo": "disciplinas/ingles_pratica_traducao_154q.json"
-    },
-    {
-      "id": "portugues-cidadania",
-      "nome": "Português e Cidadania Digital",
-      "total": 4,
-      "apoios": 0,
-      "arquivo": "disciplinas/portugues.json"
     }
   ]
 }
