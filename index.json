@@ -1,45 +1,278 @@
 {
-  "nome": "Banco Público Free Pen",
-  "versao": 2,
+  "nome": "Banco Público Oficial · Free Pen",
+  "autor": "Prof. Antonio Lucas Farias",
   "atualizado_em": "2027-01-01",
-  "total_questoes": 1521,
+  "total_questoes": 30872,
   "disciplinas": [
     {
-      "id": "historia-moderna-plus",
-      "nome": "História · Moderna PLUS (16 Capítulos)",
-      "total": 240,
-      "apoios": 64,
-      "arquivo": "disciplinas/historia_moderna_plus_240q.json"
+      "id": "biologia_1025Q",
+      "nome": "Biologia · Banco Unificado",
+      "disciplina": "Biologia",
+      "arquivo": "disciplinas/biologia_1025Q.json",
+      "total": 1025,
+      "apoios": 0,
+      "descricao": "1025 questões oficiais e autorais organizadas por assunto (100% offline)."
     },
     {
-      "id": "ingles-completo",
-      "nome": "Inglês · Moderna PLUS Completo + Tirinhas",
-      "total": 467,
-      "apoios": 95,
-      "arquivo": "disciplinas/ingles_completo_467q.json"
+      "id": "espanhol_parte1_1500Q",
+      "nome": "Espanhol · Banco Unificado (Parte 1/2)",
+      "disciplina": "Espanhol",
+      "arquivo": "disciplinas/espanhol_parte1_1500Q.json",
+      "total": 1500,
+      "apoios": 0,
+      "descricao": "1500 questões oficiais e autorais organizadas por assunto (100% offline)."
     },
     {
-      "id": "ingles-pratica-traducao",
-      "nome": "Inglês · Prática de Tradução (Texto + Frases)",
-      "total": 154,
-      "apoios": 44,
-      "arquivo": "disciplinas/ingles_pratica_traducao_154q.json"
+      "id": "espanhol_parte2_42Q",
+      "nome": "Espanhol · Banco Unificado (Parte 2/2)",
+      "disciplina": "Espanhol",
+      "arquivo": "disciplinas/espanhol_parte2_42Q.json",
+      "total": 42,
+      "apoios": 0,
+      "descricao": "42 questões oficiais e autorais organizadas por assunto (100% offline)."
     },
     {
-      "id": "filosofia",
-      "nome": "Filosofia",
+      "id": "filosofia_655Q",
+      "nome": "Filosofia · Banco Unificado",
       "disciplina": "Filosofia",
-      "arquivo": "disciplinas/filosofia.json",
-      "total": 180,
-      "descricao": "Pacote oficial de Filosofia (180 questões)"
+      "arquivo": "disciplinas/filosofia_655Q.json",
+      "total": 655,
+      "apoios": 48,
+      "descricao": "655 questões oficiais e autorais organizadas por assunto (100% offline)."
     },
     {
-      "id": "quimica",
-      "nome": "Química",
+      "id": "fisica_parte1_1500Q",
+      "nome": "Física · Banco Unificado (Parte 1/2)",
+      "disciplina": "Física",
+      "arquivo": "disciplinas/fisica_parte1_1500Q.json",
+      "total": 1500,
+      "apoios": 0,
+      "descricao": "1500 questões oficiais e autorais organizadas por assunto (100% offline)."
+    },
+    {
+      "id": "fisica_parte2_198Q",
+      "nome": "Física · Banco Unificado (Parte 2/2)",
+      "disciplina": "Física",
+      "arquivo": "disciplinas/fisica_parte2_198Q.json",
+      "total": 198,
+      "apoios": 0,
+      "descricao": "198 questões oficiais e autorais organizadas por assunto (100% offline)."
+    },
+    {
+      "id": "geografia_parte1_1500Q",
+      "nome": "Geografia · Parte 1/7 (1500 Q)",
+      "disciplina": "Geografia",
+      "arquivo": "disciplinas/geografia_parte1_1500Q.json",
+      "total": 1500,
+      "apoios": 0,
+      "descricao": "1500 questões oficiais e autorais organizadas por assunto (100% offline)."
+    },
+    {
+      "id": "geografia_parte2_1500Q",
+      "nome": "Geografia · Parte 2/7 (1500 Q)",
+      "disciplina": "Geografia",
+      "arquivo": "disciplinas/geografia_parte2_1500Q.json",
+      "total": 1500,
+      "apoios": 0,
+      "descricao": "1500 questões oficiais e autorais organizadas por assunto (100% offline)."
+    },
+    {
+      "id": "geografia_parte3_1500Q",
+      "nome": "Geografia · Parte 3/7 (1500 Q)",
+      "disciplina": "Geografia",
+      "arquivo": "disciplinas/geografia_parte3_1500Q.json",
+      "total": 1500,
+      "apoios": 0,
+      "descricao": "1500 questões oficiais e autorais organizadas por assunto (100% offline)."
+    },
+    {
+      "id": "geografia_parte4_1500Q",
+      "nome": "Geografia · Parte 4/7 (1500 Q)",
+      "disciplina": "Geografia",
+      "arquivo": "disciplinas/geografia_parte4_1500Q.json",
+      "total": 1500,
+      "apoios": 0,
+      "descricao": "1500 questões oficiais e autorais organizadas por assunto (100% offline)."
+    },
+    {
+      "id": "geografia_parte5_1500Q",
+      "nome": "Geografia · Parte 5/7 (1500 Q)",
+      "disciplina": "Geografia",
+      "arquivo": "disciplinas/geografia_parte5_1500Q.json",
+      "total": 1500,
+      "apoios": 0,
+      "descricao": "1500 questões oficiais e autorais organizadas por assunto (100% offline)."
+    },
+    {
+      "id": "geografia_parte6_1500Q",
+      "nome": "Geografia · Parte 6/7 (1500 Q)",
+      "disciplina": "Geografia",
+      "arquivo": "disciplinas/geografia_parte6_1500Q.json",
+      "total": 1500,
+      "apoios": 0,
+      "descricao": "1500 questões oficiais e autorais organizadas por assunto (100% offline)."
+    },
+    {
+      "id": "geografia_parte7_83Q",
+      "nome": "Geografia · Parte 7/7 (83 Q)",
+      "disciplina": "Geografia",
+      "arquivo": "disciplinas/geografia_parte7_83Q.json",
+      "total": 83,
+      "apoios": 0,
+      "descricao": "83 questões oficiais e autorais organizadas por assunto (100% offline)."
+    },
+    {
+      "id": "historia_parte1_img1_1174Q",
+      "nome": "História · Parte 1/2 (1174 Q)",
+      "disciplina": "História",
+      "arquivo": "disciplinas/historia_parte1_img1_1174Q.json",
+      "total": 1174,
+      "apoios": 64,
+      "descricao": "1174 questões oficiais e autorais organizadas por assunto (100% offline)."
+    },
+    {
+      "id": "historia_parte1_img2_326Q",
+      "nome": "História · Parte 2/2 (326 Q)",
+      "disciplina": "História",
+      "arquivo": "disciplinas/historia_parte1_img2_326Q.json",
+      "total": 326,
+      "apoios": 0,
+      "descricao": "326 questões oficiais e autorais organizadas por assunto (100% offline)."
+    },
+    {
+      "id": "historia_parte2_1500Q",
+      "nome": "História · Parte 2/6 (1500 Q)",
+      "disciplina": "História",
+      "arquivo": "disciplinas/historia_parte2_1500Q.json",
+      "total": 1500,
+      "apoios": 0,
+      "descricao": "1500 questões oficiais e autorais organizadas por assunto (100% offline)."
+    },
+    {
+      "id": "historia_parte3_1500Q",
+      "nome": "História · Parte 3/6 (1500 Q)",
+      "disciplina": "História",
+      "arquivo": "disciplinas/historia_parte3_1500Q.json",
+      "total": 1500,
+      "apoios": 0,
+      "descricao": "1500 questões oficiais e autorais organizadas por assunto (100% offline)."
+    },
+    {
+      "id": "historia_parte4_1500Q",
+      "nome": "História · Parte 4/6 (1500 Q)",
+      "disciplina": "História",
+      "arquivo": "disciplinas/historia_parte4_1500Q.json",
+      "total": 1500,
+      "apoios": 0,
+      "descricao": "1500 questões oficiais e autorais organizadas por assunto (100% offline)."
+    },
+    {
+      "id": "historia_parte5_1500Q",
+      "nome": "História · Parte 5/6 (1500 Q)",
+      "disciplina": "História",
+      "arquivo": "disciplinas/historia_parte5_1500Q.json",
+      "total": 1500,
+      "apoios": 0,
+      "descricao": "1500 questões oficiais e autorais organizadas por assunto (100% offline)."
+    },
+    {
+      "id": "historia_parte6_139Q",
+      "nome": "História · Parte 6/6 (139 Q)",
+      "disciplina": "História",
+      "arquivo": "disciplinas/historia_parte6_139Q.json",
+      "total": 139,
+      "apoios": 0,
+      "descricao": "139 questões oficiais e autorais organizadas por assunto (100% offline)."
+    },
+    {
+      "id": "ingles_parte1_1500Q",
+      "nome": "Inglês · Banco Unificado (Parte 1/2)",
+      "disciplina": "Inglês",
+      "arquivo": "disciplinas/ingles_parte1_1500Q.json",
+      "total": 1500,
+      "apoios": 169,
+      "descricao": "1500 questões oficiais e autorais organizadas por assunto (100% offline)."
+    },
+    {
+      "id": "ingles_parte2_628Q",
+      "nome": "Inglês · Banco Unificado (Parte 2/2)",
+      "disciplina": "Inglês",
+      "arquivo": "disciplinas/ingles_parte2_628Q.json",
+      "total": 628,
+      "apoios": 0,
+      "descricao": "628 questões oficiais e autorais organizadas por assunto (100% offline)."
+    },
+    {
+      "id": "matematica_parte1_411Q",
+      "nome": "Matemática · Banco Unificado (Parte 1/3)",
+      "disciplina": "Matemática",
+      "arquivo": "disciplinas/matematica_parte1_411Q.json",
+      "total": 411,
+      "apoios": 0,
+      "descricao": "411 questões oficiais e autorais organizadas por assunto (100% offline)."
+    },
+    {
+      "id": "matematica_parte2_1500Q",
+      "nome": "Matemática · Banco Unificado (Parte 2/3)",
+      "disciplina": "Matemática",
+      "arquivo": "disciplinas/matematica_parte2_1500Q.json",
+      "total": 1500,
+      "apoios": 0,
+      "descricao": "1500 questões oficiais e autorais organizadas por assunto (100% offline)."
+    },
+    {
+      "id": "matematica_parte3_1456Q",
+      "nome": "Matemática · Banco Unificado (Parte 3/3)",
+      "disciplina": "Matemática",
+      "arquivo": "disciplinas/matematica_parte3_1456Q.json",
+      "total": 1456,
+      "apoios": 0,
+      "descricao": "1456 questões oficiais e autorais organizadas por assunto (100% offline)."
+    },
+    {
+      "id": "portugues_parte1_532Q",
+      "nome": "Português · Banco Unificado (Parte 1/2)",
+      "disciplina": "Português",
+      "arquivo": "disciplinas/portugues_parte1_532Q.json",
+      "total": 532,
+      "apoios": 0,
+      "descricao": "532 questões oficiais e autorais organizadas por assunto (100% offline)."
+    },
+    {
+      "id": "portugues_parte2_1146Q",
+      "nome": "Português · Banco Unificado (Parte 2/2)",
+      "disciplina": "Português",
+      "arquivo": "disciplinas/portugues_parte2_1146Q.json",
+      "total": 1146,
+      "apoios": 0,
+      "descricao": "1146 questões oficiais e autorais organizadas por assunto (100% offline)."
+    },
+    {
+      "id": "quimica_parte1_1500Q",
+      "nome": "Química · Banco Unificado (Parte 1/2)",
       "disciplina": "Química",
-      "arquivo": "disciplinas/quimica.json",
-      "total": 480,
-      "descricao": "Pacote oficial de Química (480 questões)"
+      "arquivo": "disciplinas/quimica_parte1_1500Q.json",
+      "total": 1500,
+      "apoios": 120,
+      "descricao": "1500 questões oficiais e autorais organizadas por assunto (100% offline)."
+    },
+    {
+      "id": "quimica_parte2_286Q",
+      "nome": "Química · Banco Unificado (Parte 2/2)",
+      "disciplina": "Química",
+      "arquivo": "disciplinas/quimica_parte2_286Q.json",
+      "total": 286,
+      "apoios": 0,
+      "descricao": "286 questões oficiais e autorais organizadas por assunto (100% offline)."
+    },
+    {
+      "id": "sociologia_271Q",
+      "nome": "Sociologia · Banco Unificado",
+      "disciplina": "Sociologia",
+      "arquivo": "disciplinas/sociologia_271Q.json",
+      "total": 271,
+      "apoios": 0,
+      "descricao": "271 questões oficiais e autorais organizadas por assunto (100% offline)."
     }
   ]
 }
