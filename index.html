@@ -1,38 +1,436 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Banco Público Free Pen</title>
-<style>
-  body{margin:0;font-family:system-ui,sans-serif;background:#f4f6fa;color:#0f172a;padding:24px}
-  .wrap{max-width:760px;margin:0 auto}
-  .card{background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:18px;margin-top:14px;box-shadow:0 2px 10px rgba(15,23,42,.05)}
-  h1{margin:0 0 6px;font-size:26px}
-  .muted{color:#526277}
-  .pack{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px;border:1px solid #e2e8f0;border-radius:12px;margin-top:10px}
-  .badge{background:#edf3ff;color:#1d5fd1;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700}
-  a.btn{display:inline-block;padding:8px 12px;background:#1d5fd1;color:#fff;text-decoration:none;border-radius:9px;font-size:13px;font-weight:600}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free Pen · Estúdio de Avaliações Offline para Professores</title>
+  <meta name="description" content="Monte provas em PDF, corrija gabaritos pela câmera e sincronize notas com o Diário de Turma — 100% gratuito e offline para Android. Criado por Prof. Antonio Lucas Farias.">
+  <meta name="theme-color" content="#1D4ED8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="site.css">
 </head>
 <body>
-<div class="wrap">
-  <div class="card">
-    <h1>📚 Banco Público Free Pen</h1>
-    <p class="muted">Catálogo oficial de questões pronto para baixar direto dentro do aplicativo <strong>Free Pen</strong>.</p>
-    <p><span class="badge">Endpoint JSON: index.json</span></p>
-  </div>
-  <div class="card" id="packs">Carregando pacotes…</div>
-</div>
-<script>
-fetch("index.json").then(r=>r.json()).then(d=>{
-  const el=document.getElementById("packs");
-  el.innerHTML=`<h2 style="margin:0 0 8px">Pacotes disponíveis (${d.total_questoes||0} questões)</h2>` +
-    (d.disciplinas||[]).map(p=>`<div class="pack">
-      <div><strong>${p.nome}</strong><div class="muted" style="font-size:13px">${p.total} questões${p.apoios?` · ${p.apoios} apoios`:""}</div></div>
-      <a class="btn" href="${p.arquivo}" download>Baixar JSON</a>
-    </div>`).join("");
-}).catch(()=>{document.getElementById("packs").textContent="Abra index.json pelo aplicativo Free Pen.";});
-</script>
+  <header class="topbar" id="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#inicio" aria-label="Free Pen — Início">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg>
+        </span>
+        <span class="brand-text">
+          <strong>Free Pen</strong>
+          <small>ESTÚDIO DE AVALIAÇÕES</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#ecossistema">Recursos</a>
+        <a href="#acervo">Banco Público</a>
+        <a href="#como-funciona">Fluxo</a>
+        <a href="#download">Baixar</a>
+        <a href="#faq">Dúvidas</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Alternar tema claro ou escuro" title="Alternar tema">
+          <span class="theme-sun" aria-hidden="true">☀️</span>
+          <span class="theme-moon" aria-hidden="true">🌙</span>
+        </button>
+        <a class="btn btn-primary btn-sm" href="#download">Baixar grátis</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- HERO EDITORIAL + SIMULADOR INTERATIVO -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span>Android · 100% Gratuito · Funciona sem internet</span>
+          </div>
+          <h1>Monte, imprima e corrija provas no celular — <em>sem mensalidade e sem depender do Wi-Fi da escola.</em></h1>
+          <p class="hero-lead">
+            Feito de professor para professor. O <strong>Free Pen</strong> reúne banco de questões organizado por assunto, geração de provas em PDF (inclusive modo adaptado 14pt), correção por câmera em 2 etapas e integração direta com o <strong>Diário de Turma</strong>.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary btn-lg" href="downloads/Free-Pen-Android_v52_Download_Corrigido.apk" download>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Baixar Free Pen v1.0
+            </a>
+            <a class="btn btn-ghost btn-lg" href="#download">Ver Diário de Turma v4.9</a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric">
+              <span class="metric-val mono" id="hero-q-count">30.872+</span>
+              <span class="metric-lbl">Questões no acervo offline</span>
+            </div>
+            <div class="metric">
+              <span class="metric-val mono">11</span>
+              <span class="metric-lbl">Disciplinas · 124 temas</span>
+            </div>
+            <div class="metric">
+              <span class="metric-val mono">R$ 0</span>
+              <span class="metric-lbl">Sem planos nem anúncios</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- SIMULADOR INTERATIVO DO SMARTPHONE -->
+        <div class="hero-stage">
+          <div class="phone-frame" aria-label="Demonstração interativa do aplicativo Free Pen">
+            <div class="phone-notch" aria-hidden="true"></div>
+            <div class="phone-header">
+              <div class="phone-app-title">
+                <span class="phone-dot"></span>
+                <strong>Free Pen</strong>
+                <span class="phone-tag mono">v49</span>
+              </div>
+              <span class="phone-offline">● Offline</span>
+            </div>
+
+            <div class="phone-tabs" role="tablist" aria-label="Telas de demonstração">
+              <button type="button" class="phone-tab active" data-demo="bank" role="tab" aria-selected="true">🏷️ Banco</button>
+              <button type="button" class="phone-tab" data-demo="pdf" role="tab" aria-selected="false">📄 Prova PDF</button>
+              <button type="button" class="phone-tab" data-demo="xray" role="tab" aria-selected="false">📊 Raio-X</button>
+            </div>
+
+            <div class="phone-screen">
+              <!-- DEMO 1: BANCO POR ASSUNTO -->
+              <div class="demo-pane active" id="demo-bank">
+                <div class="demo-search-box">
+                  <span>🔎</span>
+                  <input type="text" id="demo-search-input" value="Simple Past" aria-label="Simular busca por assunto" autocomplete="off">
+                </div>
+                <div class="demo-pills" id="demo-topic-pills">
+                  <button type="button" class="demo-pill active" data-demo-q="Simple Past">Simple Past</button>
+                  <button type="button" class="demo-pill" data-demo-q="Urbanização">Urbanização</button>
+                  <button type="button" class="demo-pill" data-demo-q="Estequiometria">Estequiometria</button>
+                  <button type="button" class="demo-pill" data-demo-q="Cinemática">Cinemática</button>
+                </div>
+                <div class="demo-result-meta mono" id="demo-result-meta">115 questões encontradas · 47 ms</div>
+                <div class="demo-q-list" id="demo-q-list"></div>
+              </div>
+
+              <!-- DEMO 2: PROVA PDF + MODO ADAPTADO 14PT -->
+              <div class="demo-pane" id="demo-pdf" hidden>
+                <div class="demo-pdf-bar">
+                  <span>Layout da prova</span>
+                  <label class="demo-switch">
+                    <input type="checkbox" id="demo-adapted-toggle">
+                    <span>Inclusão 14pt</span>
+                  </label>
+                </div>
+                <div class="paper-sheet" id="demo-paper-sheet">
+                  <div class="paper-head">
+                    <div class="paper-crest">🏫</div>
+                    <div>
+                      <strong>AVALIAÇÃO BIMESTRAL · INGLÊS</strong>
+                      <small>Turma: 2º Ano A · Cópia #04 · Embaralhada</small>
+                    </div>
+                  </div>
+                  <div class="paper-cols" id="demo-paper-cols">
+                    <div class="paper-q">
+                      <p><strong>01.</strong> No 2º quadrinho da tirinha, a forma verbal <em>"didn't ring"</em> expressa uma ação:</p>
+                      <ul>
+                        <li>(A) habitual no presente.</li>
+                        <li>(B) concluída no passado (negativa).</li>
+                        <li>(C) planejada para o futuro.</li>
+                      </ul>
+                    </div>
+                    <div class="paper-q">
+                      <p><strong>02.</strong> Assinale a frase corretamente construída no <em>Simple Past</em>:</p>
+                      <ul>
+                        <li>(A) The boat leaved at eight.</li>
+                        <li>(B) The boat left at eight.</li>
+                        <li>(C) The boat was leave at eight.</li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="paper-omr">
+                    <span class="mono">GABARITO OMR</span>
+                    <span class="omr-bubbles">01 ◯●◯◯◯ &nbsp; 02 ◯●◯◯◯</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- DEMO 3: RAIO-X + DIÁRIO -->
+              <div class="demo-pane" id="demo-xray" hidden>
+                <div class="xray-head">
+                  <div>
+                    <strong>Raio-X · 2º Ano A</strong>
+                    <small>32 provas corrigidas pela câmera</small>
+                  </div>
+                  <span class="xray-avg mono">Média 7,4</span>
+                </div>
+                <div class="xray-bars">
+                  <div class="xray-row">
+                    <span>Q1 · Simple Past</span>
+                    <div class="bar-track"><div class="bar-fill ok" style="width:88%"></div></div>
+                    <strong class="mono">88%</strong>
+                  </div>
+                  <div class="xray-row">
+                    <span>Q2 · Irregulares</span>
+                    <div class="bar-track"><div class="bar-fill warn" style="width:54%"></div></div>
+                    <strong class="mono">54%</strong>
+                  </div>
+                  <div class="xray-row">
+                    <span>Q3 · Passive Voice</span>
+                    <div class="bar-track"><div class="bar-fill bad" style="width:31%"></div></div>
+                    <strong class="mono">31%</strong>
+                  </div>
+                  <div class="xray-row">
+                    <span>Q4 · Interpretação</span>
+                    <div class="bar-track"><div class="bar-fill ok" style="width:81%"></div></div>
+                    <strong class="mono">81%</strong>
+                  </div>
+                </div>
+                <div class="xray-callout">
+                  <span>✨ Q3 teve 69% de erro.</span>
+                  <strong>Gerar Prova de Recuperação →</strong>
+                </div>
+                <div class="xray-sync">✅ Notas sincronizadas com o Diário de Turma</div>
+              </div>
+            </div>
+          </div>
+          <p class="stage-caption">Clique nas abas acima para testar o fluxo real do aplicativo.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ECOSSISTEMA EM BENTO GRID -->
+    <section class="section" id="ecossistema">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker mono">ECOSSISTEMA COMPLETO</span>
+          <h2>Dois aplicativos pensados para a rotina real da sala de aula.</h2>
+          <p>Sem burocracia, sem telas poluídas e sem perder seus dados se o sinal de internet cair na escola.</p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card bento-wide">
+            <div class="bento-badge">App 01 · Free Pen v49</div>
+            <h3>Estúdio de Avaliações com banco para até 50.000+ questões</h3>
+            <p>
+              Organize o acervo com 1 toque entre <strong>Por Assunto</strong> (juntando livros, tirinhas e vestibulares no mesmo tema) ou <strong>Por Livro/Capítulo</strong>. A busca global com sinônimos encontra questões em milissegundos usando armazenamento local em <code>IndexedDB</code>.
+            </p>
+            <ul class="feature-list">
+              <li><strong>Provas variadas sem cola:</strong> embaralha questões e alternativas por cópia automaticamente.</li>
+              <li><strong>PDF econômico ou Inclusão 14pt:</strong> gera em 2 colunas (economiza papel) ou em 1 coluna ampliada para alunos com baixa visão / TDAH.</li>
+              <li><strong>Correção OMR em 2 etapas:</strong> mais precisão contra sombra, folha torta e marcações fracas.</li>
+              <li><strong>Raio-X + Recuperação automática:</strong> identifica quais questões a turma mais errou e monta a recuperação em 1 toque.</li>
+            </ul>
+          </article>
+
+          <article class="bento-card">
+            <div class="bento-badge badge-green">App 02 · Diário de Turma v4.9</div>
+            <h3>Chamada, notas e dossiê do aluno no bolso</h3>
+            <p>
+              Recebe automaticamente as notas corrigidas no Free Pen, organiza por <strong>ano letivo</strong> com virada de turma e gera relatórios bimestrais limpos em PDF.
+            </p>
+            <ul class="feature-list">
+              <li>Painel com 4 indicadores por turma</li>
+              <li>Dossiê individual com resumo copiável p/ WhatsApp dos pais</li>
+              <li>Renomear e avançar turmas na troca de ano</li>
+            </ul>
+          </article>
+
+          <article class="bento-card">
+            <div class="bento-badge badge-slate">Segurança de dados</div>
+            <h3>Backup privado com trava anti-acidente</h3>
+            <p>
+              Crie sua conta gratuita para salvar seus últimos <strong>5 backups privados</strong> na nuvem (provas, notas e turmas). Se reinstalar o app em outro celular, o botão de envio trava automaticamente até você restaurar — impossível sobrescrever seu trabalho por engano.
+            </p>
+          </article>
+
+          <article class="bento-card bento-wide-sm">
+            <div class="bento-badge badge-amber">Qualidade pedagógica</div>
+            <h3>Tirinhas offline, ENEM e grandes vestibulares no mesmo lugar</h3>
+            <p>
+              O banco público reúne questões oficiais do <strong>ENEM (2009–2024)</strong> com imagens embutidas offline, <strong>FUVEST, UNICAMP, UNESP, UPE, OBMEP, IFs, EsPCEx</strong>, livros didáticos e tirinhas originais de Inglês.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BANCO PÚBLICO AO VIVO -->
+    <section class="section section-tinted" id="acervo">
+      <div class="wrap">
+        <div class="section-head split-head">
+          <div>
+            <span class="kicker mono">ACERVO ONLINE INTEGRADO</span>
+            <h2>Banco Público pronto para baixar direto dentro do app.</h2>
+            <p>Ao instalar o Free Pen, basta abrir a aba <strong>Banco Público</strong> e baixar as disciplinas que você leciona.</p>
+          </div>
+          <div class="catalog-pill" id="live-catalog-status">
+            <span class="live-dot"></span>
+            <span>Carregando catálogo oficial…</span>
+          </div>
+        </div>
+
+        <div class="disciplines-grid" id="live-catalog-grid">
+          <!-- Preenchido via JS (lê index.json ao vivo com fallback imediato) -->
+        </div>
+      </div>
+    </section>
+
+    <!-- FLUXO EM 4 PASSOS -->
+    <section class="section" id="como-funciona">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker mono">DO ZERO À NOTA NO DIÁRIO</span>
+          <h2>Como funciona na rotina de uma semana de provas</h2>
+        </div>
+
+        <ol class="steps-grid">
+          <li class="step-card">
+            <span class="step-num mono">01</span>
+            <h3>Busque pelo assunto</h3>
+            <p>Digite o tema da aula (ex.: <em>Simple Past</em>, <em>Revolução Industrial</em>, <em>Estequiometria</em>) ou filtre por livro e nível de dificuldade.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num mono">02</span>
+            <h3>Gere o PDF pronto</h3>
+            <p>Escolha o número de cópias, adicione o brasão da escola e imprima em 2 colunas econômicas ou no modo adaptado 14pt.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num mono">03</span>
+            <h3>Corrija pela câmera</h3>
+            <p>Aponte o celular para o cartão-resposta. A leitura em 2 etapas confere cada bolha e calcula a nota na hora, mesmo offline.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num mono">04</span>
+            <h3>Envie para o Diário</h3>
+            <p>As notas sincronizam com o Diário de Turma e o Raio-X já mostra qual conteúdo precisa de revisão com a sala.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CENTRAL DE DOWNLOADS + GUIA ANDROID -->
+    <section class="section section-tinted" id="download">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker mono">DOWNLOAD OFICIAL · ANDROID</span>
+          <h2>Baixe os dois aplicativos gratuitamente</h2>
+          <p>Arquivos oficiais assinados. Leves, sem anúncios e sem cadastro obrigatório para usar offline.</p>
+        </div>
+
+        <div class="download-grid">
+          <div class="dl-card dl-featured">
+            <div class="dl-top">
+              <div>
+                <span class="dl-chip mono">v1.0 · PLAY STORE READY</span>
+                <h3>Free Pen · Estúdio de Avaliações</h3>
+              </div>
+              <span class="dl-size mono">~614 KB</span>
+            </div>
+            <p>Banco de questões com <code>IndexedDB</code>, organização Por Assunto / Por Livro, gerador de provas em PDF, correção OMR, Raio-X e Banco Público integrado.</p>
+            <div class="dl-actions">
+              <a class="btn btn-primary" href="downloads/Free-Pen-Android_v52_Download_Corrigido.apk" download>⬇️ Baixar Free Pen v1.0 (.apk)</a>
+            </div>
+          </div>
+
+          <div class="dl-card">
+            <div class="dl-top">
+              <div>
+                <span class="dl-chip mono">v4.9 · ANO LETIVO</span>
+                <h3>Diário de Turma</h3>
+              </div>
+              <span class="dl-size mono">~121 KB</span>
+            </div>
+            <p>Frequência, notas integradas com o Free Pen, troca de ano letivo, renomeação de turmas, dossiê individual com envio p/ WhatsApp e relatório em PDF.</p>
+            <div class="dl-actions">
+              <a class="btn btn-outline" href="downloads/Diario-de-Turma-v4.9_Ano_Letivo_e_Renomear.apk" download>⬇️ Baixar Diário v4.9 (.apk)</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="install-guide">
+          <h3>📱 Primeira vez instalando fora da Play Store? É bem simples:</h3>
+          <div class="install-steps">
+            <div>
+              <strong>1. Toque em Baixar</strong>
+              <p>O navegador pode avisar <em>"Este arquivo pode ser nocivo"</em> — é o aviso padrão do Android para qualquer arquivo <code>.apk</code> baixado fora da loja. Toque em <strong>Fazer download mesmo assim</strong>.</p>
+            </div>
+            <div>
+              <strong>2. Permita a instalação</strong>
+              <p>Ao abrir o arquivo baixado, toque em <strong>Configurações</strong> e ative <strong>Permitir desta fonte</strong> uma única vez.</p>
+            </div>
+            <div>
+              <strong>3. Abra e baixe o Banco Público</strong>
+              <p>Pronto! Dentro do Free Pen, abra <strong>Banco Público</strong> e baixe as disciplinas que desejar para usar 100% offline.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ + CRIADOR -->
+    <section class="section" id="faq">
+      <div class="wrap faq-layout">
+        <div>
+          <span class="kicker mono">PERGUNTAS FREQUENTES</span>
+          <h2>Dúvidas comuns dos professores</h2>
+          <div class="faq-list">
+            <details open>
+              <summary>Preciso de internet na sala de aula para usar?</summary>
+              <p>Não. Depois que você baixa os pacotes de questões da sua disciplina, tudo (busca, geração de PDF, correção por câmera e Diário de Turma) funciona 100% offline no celular.</p>
+            </details>
+            <details>
+              <summary>O aplicativo vai passar a ser pago depois?</summary>
+              <p>O Free Pen nasceu como um projeto independente feito por professor para ajudar colegas de escola no dia a dia. Ele é gratuito e sem anúncios invasivos.</p>
+            </details>
+            <details>
+              <summary>Se eu trocar de celular, perco minhas provas e notas?</summary>
+              <p>Não. Na aba <strong>Backup</strong>, você cria uma conta gratuita e salva até 5 backups privados na nuvem (ou exporta um arquivo JSON manual). Ao logar no celular novo, basta tocar em Restaurar.</p>
+            </details>
+            <details>
+              <summary>Posso criar ou importar minhas próprias questões?</summary>
+              <p>Sim! Você pode cadastrar questões manualmente com texto de apoio ou tirinha, ou importar pacotes próprios em JSON, CSV ou TXT.</p>
+            </details>
+          </div>
+        </div>
+
+        <aside class="creator-card">
+          <span class="kicker mono">SOBRE O PROJETO</span>
+          <h3>Construído na prática, pensando em quem corrige pilha de prova no domingo à noite.</h3>
+          <p>
+            O <strong>Free Pen</strong> e o <strong>Diário de Turma</strong> foram idealizados e desenvolvidos pelo <strong>Prof. Antonio Lucas Farias</strong> para dar aos professores uma ferramenta rápida, limpa, offline e acessível — sem travar no Wi-Fi da escola e sem cobrar assinaturas caras.
+          </p>
+          <div class="creator-sign">
+            <div class="creator-avatar" aria-hidden="true">AL</div>
+            <div>
+              <strong>Prof. Antonio Lucas Farias</strong>
+              <small>Criador · Free Pen &amp; Diário de Turma</small>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div>
+        <strong>Free Pen · Estúdio de Avaliações</strong>
+        <p class="muted">Criado por Prof. Antonio Lucas Farias · Projeto educacional independente.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#download">Downloads</a>
+        <a href="#acervo">Banco Público</a>
+        <a href="privacidade.html">Privacidade</a>
+        <a href="exclusao-conta.html">Excluir conta</a>
+        <a href="confirmado.html">Confirmação</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="site.js"></script>
 </body>
 </html>
