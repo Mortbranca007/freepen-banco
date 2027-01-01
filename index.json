@@ -1,8 +1,8 @@
 {
   "nome": "Banco Público Free Pen",
   "versao": 2,
-  "atualizado_em": "2026-12-31",
-  "total_questoes": 861,
+  "atualizado_em": "2027-01-01",
+  "total_questoes": 1041,
   "disciplinas": [
     {
       "id": "historia-moderna-plus",
@@ -24,6 +24,14 @@
       "total": 154,
       "apoios": 44,
       "arquivo": "disciplinas/ingles_pratica_traducao_154q.json"
+    },
+    {
+      "id": "filosofia",
+      "nome": "Filosofia",
+      "disciplina": "Filosofia",
+      "arquivo": "disciplinas/filosofia.json",
+      "total": 180,
+      "descricao": "Pacote oficial de Filosofia (180 questões)"
     }
   ]
 }
