@@ -2,7 +2,7 @@
   "nome": "Banco Público Free Pen",
   "versao": 2,
   "atualizado_em": "2027-01-01",
-  "total_questoes": 1041,
+  "total_questoes": 1521,
   "disciplinas": [
     {
       "id": "historia-moderna-plus",
@@ -32,6 +32,14 @@
       "arquivo": "disciplinas/filosofia.json",
       "total": 180,
       "descricao": "Pacote oficial de Filosofia (180 questões)"
+    },
+    {
+      "id": "quimica",
+      "nome": "Química",
+      "disciplina": "Química",
+      "arquivo": "disciplinas/quimica.json",
+      "total": 480,
+      "descricao": "Pacote oficial de Química (480 questões)"
     }
   ]
 }
